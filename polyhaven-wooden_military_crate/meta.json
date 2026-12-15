@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Wooden Military Crate",
+  "file": "polyhaven-wooden_military_crate/polyhaven-wooden_military_crate.zip",
+  "zip": "polyhaven-wooden_military_crate.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/wooden_military_crate",
+  "license": "CC0",
+  "author": "Prabhjinder Singh",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,containers,military,crate,box,army",
+  "attr": "optional: Prabhjinder Singh (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 22986. Source page states CC0.",
+  "kind": "pack"
+}

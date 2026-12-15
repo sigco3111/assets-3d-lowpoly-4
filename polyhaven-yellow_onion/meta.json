@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Yellow Onion",
+  "file": "polyhaven-yellow_onion/polyhaven-yellow_onion.zip",
+  "zip": "polyhaven-yellow_onion.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/yellow_onion",
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "tags": "3d,poly haven,cc0,props,food,culinary,kitchen,cooking,vegetables",
+  "attr": "optional: Kuutti Siitonen (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 5444. Source page states CC0.",
+  "kind": "pack"
+}

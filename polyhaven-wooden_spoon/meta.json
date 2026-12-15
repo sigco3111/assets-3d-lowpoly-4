@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Wooden Spoon",
+  "file": "polyhaven-wooden_spoon/polyhaven-wooden_spoon.zip",
+  "zip": "polyhaven-wooden_spoon.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/wooden_spoon",
+  "license": "CC0",
+  "author": "Ronnie Barter",
+  "tags": "3d,poly haven,cc0,props,dishes,cutlery,spoon,kitchen,cookware",
+  "attr": "optional: Ronnie Barter (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 6576. Source page states CC0.",
+  "kind": "pack"
+}

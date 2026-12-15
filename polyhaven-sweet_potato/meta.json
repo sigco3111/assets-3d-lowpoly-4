@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Sweet Potato",
+  "file": "polyhaven-sweet_potato/polyhaven-sweet_potato.zip",
+  "zip": "polyhaven-sweet_potato.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/sweet_potato",
+  "license": "CC0",
+  "author": "Jan Martens",
+  "tags": "3d,poly haven,cc0,food,nature,potato,root,vegetable,dirty",
+  "attr": "optional: Jan Martens (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 2042. Source page states CC0.",
+  "kind": "pack"
+}

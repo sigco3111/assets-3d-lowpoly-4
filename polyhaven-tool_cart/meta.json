@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Tool Cart",
+  "file": "polyhaven-tool_cart/polyhaven-tool_cart.zip",
+  "zip": "polyhaven-tool_cart.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/tool_cart",
+  "license": "CC0",
+  "author": "Savva Zakharov",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,industrial,furniture,rusted,metal,cart,drawer",
+  "attr": "optional: Savva Zakharov (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 29394. Source page states CC0.",
+  "kind": "pack"
+}

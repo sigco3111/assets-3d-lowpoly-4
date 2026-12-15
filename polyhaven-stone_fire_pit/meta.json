@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Stone Fire Pit",
+  "file": "polyhaven-stone_fire_pit/polyhaven-stone_fire_pit.zip",
+  "zip": "polyhaven-stone_fire_pit.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/stone_fire_pit",
+  "license": "CC0",
+  "author": "Sebastian Platen",
+  "tags": "3d,poly haven,cc0,structures,buildings,furniture,outdoor,garden,fire,bbq",
+  "attr": "optional: Sebastian Platen (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 3887. Source page states CC0.",
+  "kind": "pack"
+}

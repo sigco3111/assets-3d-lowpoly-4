@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Street Rat",
+  "file": "polyhaven-street_rat/polyhaven-street_rat.zip",
+  "zip": "polyhaven-street_rat.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/street_rat",
+  "license": "CC0",
+  "author": "Sean Buckley",
+  "tags": "3d,poly haven,cc0,nature,creature,collection: hidden_alley,rat,mouse,animal,vermin",
+  "attr": "optional: Sean Buckley (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 14286. Source page states CC0.",
+  "kind": "pack"
+}

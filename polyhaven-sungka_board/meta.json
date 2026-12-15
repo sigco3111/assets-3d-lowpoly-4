@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Sungka Board",
+  "file": "polyhaven-sungka_board/polyhaven-sungka_board.zip",
+  "zip": "polyhaven-sungka_board.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/sungka_board",
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,decorative,props,collection: the_shed,shed,game,boardgame,wooden",
+  "attr": "optional: Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 7304. Source page states CC0.",
+  "kind": "pack"
+}

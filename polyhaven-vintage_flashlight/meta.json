@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Vintage Flashlight",
+  "file": "polyhaven-vintage_flashlight/polyhaven-vintage_flashlight.zip",
+  "zip": "polyhaven-vintage_flashlight.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/vintage_flashlight",
+  "license": "CC0",
+  "author": "Omar M. El-Safy",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,lighting,electronics,antique,vintage,old,metal",
+  "attr": "optional: Omar M. El-Safy (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 10562. Source page states CC0.",
+  "kind": "pack"
+}

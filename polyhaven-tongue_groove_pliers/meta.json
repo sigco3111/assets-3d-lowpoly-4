@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Tongue & Groove Pliers",
+  "file": "polyhaven-tongue_groove_pliers/polyhaven-tongue_groove_pliers.zip",
+  "zip": "polyhaven-tongue_groove_pliers.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/tongue_groove_pliers",
+  "license": "CC0",
+  "author": "BKS",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,tools,wrench,adjustable wrench,serrated jaws,black grips",
+  "attr": "optional: BKS (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 2694. Source page states CC0.",
+  "kind": "pack"
+}

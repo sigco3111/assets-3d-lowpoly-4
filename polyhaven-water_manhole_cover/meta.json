@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Water Manhole Cover",
+  "file": "polyhaven-water_manhole_cover/polyhaven-water_manhole_cover.zip",
+  "zip": "polyhaven-water_manhole_cover.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/water_manhole_cover",
+  "license": "CC0",
+  "author": "Raunox",
+  "tags": "3d,poly haven,cc0,industrial,structures,collection: hidden_alley,infrastructure,drainage,utility,manhole",
+  "attr": "optional: Raunox (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 6301. Source page states CC0.",
+  "kind": "pack"
+}

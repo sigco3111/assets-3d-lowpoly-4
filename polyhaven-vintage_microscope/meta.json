@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Vintage Microscope",
+  "file": "polyhaven-vintage_microscope/polyhaven-vintage_microscope.zip",
+  "zip": "polyhaven-vintage_microscope.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/vintage_microscope",
+  "license": "CC0",
+  "author": "Luis José Fernández Rodríguez",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,instrument,industrial,antique,brass,scientific,optical",
+  "attr": "optional: Luis José Fernández Rodríguez (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 20631. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Wheelchair 01",
+  "file": "polyhaven-wheelchair_01/polyhaven-wheelchair_01.zip",
+  "zip": "polyhaven-wheelchair_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/wheelchair_01",
+  "license": "CC0",
+  "author": "Garreth Dean",
+  "tags": "3d,poly haven,cc0,props,infirmary,hospital,wheelchair,medical",
+  "attr": "optional: Garreth Dean (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 40252. Source page states CC0.",
+  "kind": "pack"
+}

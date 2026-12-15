@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Vintage Microwave",
+  "file": "polyhaven-vintage_microwave/polyhaven-vintage_microwave.zip",
+  "zip": "polyhaven-vintage_microwave.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/vintage_microwave",
+  "license": "CC0",
+  "author": "Adam Nekola",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,appliances,electronics,vintage,retro,wooden,70s",
+  "attr": "optional: Adam Nekola (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 8120. Source page states CC0.",
+  "kind": "pack"
+}

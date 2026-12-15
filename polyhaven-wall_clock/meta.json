@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Wall Clock",
+  "file": "polyhaven-wall_clock/polyhaven-wall_clock.zip",
+  "zip": "polyhaven-wall_clock.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/wall_clock",
+  "license": "CC0",
+  "author": "PierreB3D",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,decorative,appliances,time,timepiece,watch,watchface",
+  "attr": "optional: PierreB3D (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 3658. Source page states CC0.",
+  "kind": "pack"
+}

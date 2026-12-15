@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Vintage Suitcase",
+  "file": "polyhaven-vintage_suitcase/polyhaven-vintage_suitcase.zip",
+  "zip": "polyhaven-vintage_suitcase.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/vintage_suitcase",
+  "license": "CC0",
+  "author": "Maximilian Schuster",
+  "tags": "3d,poly haven,cc0,decorative,props,vintage,old,hand made,stickers",
+  "attr": "optional: Maximilian Schuster (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 16474. Source page states CC0.",
+  "kind": "pack"
+}

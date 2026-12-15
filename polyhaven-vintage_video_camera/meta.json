@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Vintage Video Camera",
+  "file": "polyhaven-vintage_video_camera/polyhaven-vintage_video_camera.zip",
+  "zip": "polyhaven-vintage_video_camera.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/vintage_video_camera",
+  "license": "CC0",
+  "author": "James Ray Cock, Jenelle van Heerden",
+  "tags": "3d,poly haven,cc0,electronics,appliances,old,vintage,photography,film",
+  "attr": "optional: James Ray Cock, Jenelle van Heerden (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 18682. Source page states CC0.",
+  "kind": "pack"
+}

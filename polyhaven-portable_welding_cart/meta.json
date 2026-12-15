@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Portable Welding Cart",
+  "file": "polyhaven-portable_welding_cart/polyhaven-portable_welding_cart.zip",
+  "zip": "polyhaven-portable_welding_cart.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/portable_welding_cart",
+  "license": "CC0",
+  "author": "Georgii Gorbunov",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,industrial,containers,fuel,welding,cart,gas torch",
+  "attr": "optional: Georgii Gorbunov (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 29418. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Power Box 01",
+  "file": "polyhaven-power_box_01/polyhaven-power_box_01.zip",
+  "zip": "polyhaven-power_box_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/power_box_01",
+  "license": "CC0",
+  "author": "Rico Cilliers, Yann Kervran",
+  "tags": "3d,poly haven,cc0,industrial,props,electronics,box,electrical,power,wiring",
+  "attr": "optional: Rico Cilliers, Yann Kervran (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 21272. Source page states CC0.",
+  "kind": "pack"
+}

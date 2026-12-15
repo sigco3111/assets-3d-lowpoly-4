@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Plastic Container",
+  "file": "polyhaven-plastic_container/polyhaven-plastic_container.zip",
+  "zip": "polyhaven-plastic_container.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/plastic_container",
+  "license": "CC0",
+  "author": "PierreB3D",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,containers,storage bin,rectangular bin,storage,box",
+  "attr": "optional: PierreB3D (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 4070. Source page states CC0.",
+  "kind": "pack"
+}

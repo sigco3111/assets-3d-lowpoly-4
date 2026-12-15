@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Retro Multimeter",
+  "file": "polyhaven-retro_multimeter/polyhaven-retro_multimeter.zip",
+  "zip": "polyhaven-retro_multimeter.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/retro_multimeter",
+  "license": "CC0",
+  "author": "elli moeller",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,electronics,industrial,old,vintage,antique,analog",
+  "attr": "optional: elli moeller (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 13356. Source page states CC0.",
+  "kind": "pack"
+}

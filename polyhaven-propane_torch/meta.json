@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Propane Torch",
+  "file": "polyhaven-propane_torch/polyhaven-propane_torch.zip",
+  "zip": "polyhaven-propane_torch.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/propane_torch",
+  "license": "CC0",
+  "author": "Jan W",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,tools,garage,workshop,maintenance,propane torch",
+  "attr": "optional: Jan W (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 4848. Source page states CC0.",
+  "kind": "pack"
+}

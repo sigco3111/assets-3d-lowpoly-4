@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Projector Screen",
+  "file": "polyhaven-projector_screen/polyhaven-projector_screen.zip",
+  "zip": "polyhaven-projector_screen.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/projector_screen",
+  "license": "CC0",
+  "author": "PeterM",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,office,tripod,film,presentation,projection",
+  "attr": "optional: PeterM (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 8727. Source page states CC0.",
+  "kind": "pack"
+}

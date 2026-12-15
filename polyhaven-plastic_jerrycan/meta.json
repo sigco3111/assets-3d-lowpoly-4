@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Plastic Jerrycan",
+  "file": "polyhaven-plastic_jerrycan/polyhaven-plastic_jerrycan.zip",
+  "zip": "polyhaven-plastic_jerrycan.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/plastic_jerrycan",
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,containers,dirty,worn,plastic,fuel",
+  "attr": "optional: Ulan Cabanilla (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 7348. Source page states CC0.",
+  "kind": "pack"
+}

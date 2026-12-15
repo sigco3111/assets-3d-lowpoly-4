@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Plastic Crate 01",
+  "file": "polyhaven-plastic_crate_01/polyhaven-plastic_crate_01.zip",
+  "zip": "polyhaven-plastic_crate_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/plastic_crate_01",
+  "license": "CC0",
+  "author": "PierreB3D",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,containers,beverage crate,milk crate,storage,crate",
+  "attr": "optional: PierreB3D (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 18320. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Stick Grenade",
+  "file": "polyhaven-stick_grenade/polyhaven-stick_grenade.zip",
+  "zip": "polyhaven-stick_grenade.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/stick_grenade",
+  "license": "CC0",
+  "author": "singaii",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,weapons,hand grenade,world war 2,bomb,explosive",
+  "attr": "optional: singaii (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 6250. Source page states CC0.",
+  "kind": "pack"
+}

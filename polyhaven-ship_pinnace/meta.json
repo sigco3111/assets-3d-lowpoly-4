@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Ship Pinnace",
+  "file": "release:polyhaven-ship_pinnace-v1/polyhaven-ship_pinnace.zip",
+  "zip": "polyhaven-ship_pinnace.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/ship_pinnace",
+  "license": "CC0",
+  "author": "James Ray Cock, Rico Cilliers, Nicolò Zubbini, Yann Kervran",
+  "tags": "3d,poly haven,cc0,ships,rigged,collection: smugglers_cove,old,wooden,wood,colonial",
+  "attr": "optional: James Ray Cock, Rico Cilliers, Nicolò Zubbini, Yann Kervran (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 183837. Source page states CC0.",
+  "kind": "pack"
+}

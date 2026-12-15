@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Service Pistol",
+  "file": "polyhaven-service_pistol/polyhaven-service_pistol.zip",
+  "zip": "polyhaven-service_pistol.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/service_pistol",
+  "license": "CC0",
+  "author": "Mateusz Sadek",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,weapons,vintage,semi-automatic,metal,cold war",
+  "attr": "optional: Mateusz Sadek (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 27548. Source page states CC0.",
+  "kind": "pack"
+}

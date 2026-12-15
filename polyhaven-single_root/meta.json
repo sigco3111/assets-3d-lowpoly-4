@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Single Root",
+  "file": "polyhaven-single_root/polyhaven-single_root.zip",
+  "zip": "polyhaven-single_root.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/single_root",
+  "license": "CC0",
+  "author": "Jenelle van Heerden",
+  "tags": "3d,poly haven,cc0,nature,plants,ground cover,roots,tree,forest,natural",
+  "attr": "optional: Jenelle van Heerden (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 114424. Source page states CC0.",
+  "kind": "pack"
+}

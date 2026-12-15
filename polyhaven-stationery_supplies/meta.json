@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Stationery Supplies",
+  "file": "polyhaven-stationery_supplies/polyhaven-stationery_supplies.zip",
+  "zip": "polyhaven-stationery_supplies.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/stationery_supplies",
+  "license": "CC0",
+  "author": "Mateusz Sadek",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,office,pen,pencil,eraser,stationery",
+  "attr": "optional: Mateusz Sadek (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 4412. Source page states CC0.",
+  "kind": "pack"
+}

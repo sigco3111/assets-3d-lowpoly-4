@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Pipe Wrench",
+  "file": "polyhaven-pipe_wrench/polyhaven-pipe_wrench.zip",
+  "zip": "polyhaven-pipe_wrench.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/pipe_wrench",
+  "license": "CC0",
+  "author": "Will Evarts",
+  "tags": "3d,poly haven,cc0,industrial,tools,collection: hidden_alley,wrench,garage,workshop,construction",
+  "attr": "optional: Will Evarts (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 10746. Source page states CC0.",
+  "kind": "pack"
+}

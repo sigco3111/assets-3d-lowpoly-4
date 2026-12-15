@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Periwinkle Plant",
+  "file": "polyhaven-periwinkle_plant/polyhaven-periwinkle_plant.zip",
+  "zip": "polyhaven-periwinkle_plant.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/periwinkle_plant",
+  "license": "CC0",
+  "author": "Amal Kumar",
+  "tags": "3d,poly haven,cc0,nature,ground cover,plants,small flowers,shrub,bush,spring",
+  "attr": "optional: Amal Kumar (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 67388. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Fir Tree 01",
+  "file": "release:polyhaven-fir_tree_01-v1/polyhaven-fir_tree_01.zip",
+  "zip": "polyhaven-fir_tree_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/fir_tree_01",
+  "license": "CC0",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,plants,trees,fir,tree,geometry nodes,woodland",
+  "attr": "optional: Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 7853731. Source page states CC0.",
+  "kind": "pack"
+}

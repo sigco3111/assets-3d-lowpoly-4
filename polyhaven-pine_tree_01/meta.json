@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Pine Tree 01",
+  "file": "release:polyhaven-pine_tree_01-v1/polyhaven-pine_tree_01.zip",
+  "zip": "polyhaven-pine_tree_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/pine_tree_01",
+  "license": "CC0",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,plants,trees,pine,tree,needles,branches",
+  "attr": "optional: Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 17427094. Source page states CC0.",
+  "kind": "pack"
+}

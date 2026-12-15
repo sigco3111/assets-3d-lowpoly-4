@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Jacaranda Tree",
+  "file": "release:polyhaven-jacaranda_tree-v1/polyhaven-jacaranda_tree.zip",
+  "zip": "polyhaven-jacaranda_tree.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/jacaranda_tree",
+  "license": "CC0",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,plants,trees,tree,natural,nature,green",
+  "attr": "optional: Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 312356. Source page states CC0.",
+  "kind": "pack"
+}

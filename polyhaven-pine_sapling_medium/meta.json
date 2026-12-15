@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Pine Sapling Medium",
+  "file": "release:polyhaven-pine_sapling_medium-v1/polyhaven-pine_sapling_medium.zip",
+  "zip": "polyhaven-pine_sapling_medium.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/pine_sapling_medium",
+  "license": "CC0",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,plants,trees,woodland,needles,pine,tree",
+  "attr": "optional: Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 9784670. Source page states CC0.",
+  "kind": "pack"
+}

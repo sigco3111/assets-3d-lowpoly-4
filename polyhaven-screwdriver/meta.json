@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Screwdriver",
+  "file": "polyhaven-screwdriver/polyhaven-screwdriver.zip",
+  "zip": "polyhaven-screwdriver.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/screwdriver",
+  "license": "CC0",
+  "author": "PierreB3D",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,tools,props,flathead,slotted,worn,red",
+  "attr": "optional: PierreB3D (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 3412. Source page states CC0.",
+  "kind": "pack"
+}

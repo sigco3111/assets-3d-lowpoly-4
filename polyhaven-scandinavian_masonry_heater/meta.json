@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Scandinavian Masonry Heater",
+  "file": "polyhaven-scandinavian_masonry_heater/polyhaven-scandinavian_masonry_heater.zip",
+  "zip": "polyhaven-scandinavian_masonry_heater.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/scandinavian_masonry_heater",
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "tags": "3d,poly haven,cc0,appliances,heater,home heating,furnace,fireplace",
+  "attr": "optional: Kuutti Siitonen (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 9350. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Rubber Boots",
+  "file": "polyhaven-rubber_boots/polyhaven-rubber_boots.zip",
+  "zip": "polyhaven-rubber_boots.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/rubber_boots",
+  "license": "CC0",
+  "author": "L",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,props,clothing,shoes,outdoor,waterproof",
+  "attr": "optional: L (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 35004. Source page states CC0.",
+  "kind": "pack"
+}

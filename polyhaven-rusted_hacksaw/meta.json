@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Rusted Hacksaw",
+  "file": "polyhaven-rusted_hacksaw/polyhaven-rusted_hacksaw.zip",
+  "zip": "polyhaven-rusted_hacksaw.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/rusted_hacksaw",
+  "license": "CC0",
+  "author": "Dabou Master",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,tools,props,rusted,corroded,weathered,metal",
+  "attr": "optional: Dabou Master (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 6546. Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Security Camera 01",
+  "file": "polyhaven-security_camera_01/polyhaven-security_camera_01.zip",
+  "zip": "polyhaven-security_camera_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/security_camera_01",
+  "license": "CC0",
+  "author": "Alexander Otterbeck, Yann Kervran",
+  "tags": "3d,poly haven,cc0,electronics,appliances,industrial,cctv,surveillance,monitoring,police",
+  "attr": "optional: Alexander Otterbeck, Yann Kervran (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 13571. Source page states CC0.",
+  "kind": "pack"
+}

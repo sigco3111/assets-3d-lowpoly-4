@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Screwdrivers 02",
+  "file": "polyhaven-screwdrivers_02/polyhaven-screwdrivers_02.zip",
+  "zip": "polyhaven-screwdrivers_02.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/screwdrivers_02",
+  "license": "CC0",
+  "author": "BKS",
+  "tags": "3d,poly haven,cc0,collection: project_lighthouse,tools,props,vintage,flathead,phillips,wooden-handle",
+  "attr": "optional: BKS (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 3548. Source page states CC0.",
+  "kind": "pack"
+}

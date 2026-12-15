@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Sand Rocks Small 01",
+  "file": "release:polyhaven-sand_rocks_small_01-v1/polyhaven-sand_rocks_small_01.zip",
+  "zip": "polyhaven-sand_rocks_small_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/sand_rocks_small_01",
+  "license": "CC0",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,rocks,collection: smugglers_cove,sand,rocks,seaside,shore",
+  "attr": "optional: Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 1386500. Source page states CC0.",
+  "kind": "pack"
+}

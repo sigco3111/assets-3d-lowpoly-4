@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Seadogs Compass",
+  "file": "polyhaven-seadogs_compass/polyhaven-seadogs_compass.zip",
+  "zip": "polyhaven-seadogs_compass.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/seadogs_compass",
+  "license": "CC0",
+  "author": "Benny Weimer",
+  "tags": "3d,poly haven,cc0,props,tools,decorative,old,vintage,antique,brass",
+  "attr": "optional: Benny Weimer (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 11645. Source page states CC0.",
+  "kind": "pack"
+}

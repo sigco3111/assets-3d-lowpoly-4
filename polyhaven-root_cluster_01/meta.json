@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Root Cluster 01",
+  "file": "release:polyhaven-root_cluster_01-v1/polyhaven-root_cluster_01.zip",
+  "zip": "polyhaven-root_cluster_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/root_cluster_01",
+  "license": "CC0",
+  "author": "Jenelle van Heerden, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,nature,collection: verdant_trail,plants,root,tree,forest,foliage",
+  "attr": "optional: Jenelle van Heerden, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-15",
+  "notes": "Poly Haven CC0 model (glTF, 1k textures), polycount 225261. Source page states CC0.",
+  "kind": "pack"
+}

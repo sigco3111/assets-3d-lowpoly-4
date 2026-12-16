@@ -1,0 +1,4 @@
+Source: https://opengameart.org/content/3d-car-model-for-unity-unreal-engine-ready-for-car-controller-%F0%9F%9A%97
+Author: mabaci
+License: CC0 (stated on the source page)
+Retrieved: 2026-12-16

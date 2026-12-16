@@ -1,0 +1,14 @@
+{
+  "name": "Arcade Machine",
+  "file": "oga-arcade-machine/oga-arcade-machine.zip",
+  "zip": "oga-arcade-machine.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/arcade-machine",
+  "license": "CC0",
+  "author": "neincenets",
+  "tags": "3d,opengameart,cc0,arcade,lowpoly,machine",
+  "attr": "optional: neincenets (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

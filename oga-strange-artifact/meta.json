@@ -1,0 +1,14 @@
+{
+  "name": "Strange Artifact",
+  "file": "oga-strange-artifact/oga-strange-artifact.zip",
+  "zip": "oga-strange-artifact.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/strange-artifact",
+  "license": "CC0",
+  "author": "creatorbyte",
+  "tags": "3d,opengameart,cc0,b3d,lowpoly,psx,blender",
+  "attr": "optional: creatorbyte (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

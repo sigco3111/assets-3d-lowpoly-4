@@ -1,0 +1,14 @@
+{
+  "name": "PBR Industrial Asset Pack",
+  "file": "release:oga-pbr-industrial-asset-pack-v1/oga-pbr-industrial-asset-pack.zip",
+  "zip": "oga-pbr-industrial-asset-pack.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/pbr-industrial-asset-pack",
+  "license": "CC0",
+  "author": "a52",
+  "tags": "3d,opengameart,cc0,industry,industrial,PBR,factory,tank",
+  "attr": "optional: a52 (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

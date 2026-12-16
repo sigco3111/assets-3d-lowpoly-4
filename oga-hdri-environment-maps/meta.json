@@ -1,0 +1,14 @@
+{
+  "name": "HDRI Environment Maps",
+  "file": "release:oga-hdri-environment-maps-v1/oga-hdri-environment-maps.zip",
+  "zip": "oga-hdri-environment-maps.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/hdri-environment-maps",
+  "license": "CC0",
+  "author": "KillGorack",
+  "tags": "3d,opengameart,cc0,HDRI,environment",
+  "attr": "optional: KillGorack (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

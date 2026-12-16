@@ -1,0 +1,14 @@
+{
+  "name": "Chess board & pieces",
+  "file": "release:oga-chess-board-pieces-v1/oga-chess-board-pieces.zip",
+  "zip": "oga-chess-board-pieces.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/chess-board-pieces",
+  "license": "CC0",
+  "author": "KillGorack",
+  "tags": "3d,opengameart,cc0,chess board,chess piece,chess",
+  "attr": "optional: KillGorack (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

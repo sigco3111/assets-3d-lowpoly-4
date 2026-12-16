@@ -1,0 +1,14 @@
+{
+  "name": "PBR Materials (Rocks)",
+  "file": "release:oga-pbr-materials-rocks-v1/oga-pbr-materials-rocks.zip",
+  "zip": "oga-pbr-materials-rocks.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/pbr-materials-rocks",
+  "license": "CC0",
+  "author": "KillGorack",
+  "tags": "3d,opengameart,cc0,PBR,material,Materials",
+  "attr": "optional: KillGorack (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

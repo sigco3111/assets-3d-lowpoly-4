@@ -1,0 +1,14 @@
+{
+  "name": "Tool Pack 2",
+  "file": "release:oga-tool-pack-2-v1/oga-tool-pack-2.zip",
+  "zip": "oga-tool-pack-2.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/tool-pack-2",
+  "license": "CC0",
+  "author": "LonesomeDucky",
+  "tags": "3d,opengameart,cc0,tool,tools,hammer,mallet,rubber",
+  "attr": "optional: LonesomeDucky (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

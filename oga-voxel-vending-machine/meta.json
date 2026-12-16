@@ -1,0 +1,14 @@
+{
+  "name": "Voxel Vending Machine",
+  "file": "oga-voxel-vending-machine/oga-voxel-vending-machine.zip",
+  "zip": "oga-voxel-vending-machine.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/voxel-vending-machine",
+  "license": "CC0",
+  "author": "MonoTone",
+  "tags": "3d,opengameart,cc0,vending machine,soda,Soda Machine,voxel",
+  "attr": "optional: MonoTone (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

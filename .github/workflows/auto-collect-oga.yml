@@ -71,6 +71,7 @@ jobs:
               print('repo size near limit, stop'); sys.exit(0)
           cat = get('https://raw.githubusercontent.com/sigco3111/game-asset-catalog/main/catalog.csv').decode('utf-8', 'replace').lower()
           have = set(os.listdir('.'))
+          catnames = set(l.split(',')[0].strip().lower() for l in cat.split('\n'))
           ALLOWED = {'CC0': 'CC0', 'CC-BY 3.0': 'CC-BY 3.0', 'CC-BY 4.0': 'CC-BY 4.0', 'OGA-BY 3.0': 'OGA-BY 3.0', 'OGA-BY 4.0': 'OGA-BY 4.0', 'GPL 3.0': 'GPL 3.0', 'GPL 2.0': 'GPL 2.0'}
           TID = [4, 2, 17981, 10310, 31772, 6, 5]
           slugs = []
@@ -108,12 +109,16 @@ jobs:
                   if 'ai generated' in body_txt or 'ai-generated' in body_txt or 'midjourney' in body_txt or 'stable diffusion' in body_txt:
                       print('SKIP ai', s); continue
                   title = html.unescape(re.search(r'<title>([^<|]*)', pg).group(1)).strip()
+                  if title.lower() in catnames or title.lower().replace('-', ' ') in catnames:
+                      print('SKIP name in catalog', s); continue
                   fm = re.search(r'field-name-field-art-files.*?</ul>', pg, re.S)
                   files = re.findall(r'<a href="(https://opengameart.org/sites/default/files/[^"]+)"[^>]*download="([^"]+)"', fm.group(0)) if fm else []
                   if not files:
                       print('SKIP nofiles', s); continue
                   am = re.search(r"class='username'><a[^>]*>([^<]+)<", pg)
                   author = html.unescape(am.group(1)).strip() if am else 'OpenGameArt contributor'
+                  if 'kenney' in author.lower() or 'quaternius' in author.lower():
+                      print('SKIP author held/dup', s, author); continue
                   tagm = re.search(r'field-name-field-art-tags.*?</div></div></div>', pg, re.S)
                   tags = [html.unescape(x) for x in re.findall(r'>([^<]+)</a></div>', tagm.group(0))] if tagm else []
                   pv = re.search(r'field-name-field-art-preview.*?<img src=.([^\s\'"]+)', pg, re.S)

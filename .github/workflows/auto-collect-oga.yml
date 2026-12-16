@@ -78,7 +78,7 @@ jobs:
           for lic in TID:
               for p in range(0, 40):
                   try:
-                      t = get('https://opengameart.org/art-search-advanced?keys=&field_art_type_tid%5B%5D=10&field_art_licenses_tid%5B%5D=%d&sort_by=created&sort_order=DESC&page=%d' % (lic, p)).decode('utf-8', 'replace')
+                      t = get('https://opengameart.org/art-search-advanced?keys=&field_art_type_tid%5B%5D=10&field_art_licenses_tid%5B%5D=' + str(lic) + '&sort_by=created&sort_order=DESC&page=' + str(p)).decode('utf-8', 'replace')
                   except Exception as e:
                       print('list error', lic, p, repr(e)); break
                   ls = re.findall(r'<span class="art-preview-title"><a href="(/content/[^"]+)"', t)

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Embedded Plank Flooring (Texture)",
+  "file": "release:polyhaven-embedded_plank_flooring-v1/polyhaven-embedded_plank_flooring.zip",
+  "zip": "polyhaven-embedded_plank_flooring.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/embedded_plank_flooring",
+  "license": "CC0",
+  "author": "Dimitrios Savva",
+  "tags": "3d,poly haven,cc0,texture,floor,man made,plaster-concrete,rough,uneven,wood,embedded planks",
+  "attr": "optional: Dimitrios Savva (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 texture (1k). Source page states CC0.",
+  "kind": "pack"
+}

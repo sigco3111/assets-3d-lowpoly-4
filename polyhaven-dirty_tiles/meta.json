@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Dirty Tiles (Texture)",
+  "file": "release:polyhaven-dirty_tiles-v1/polyhaven-dirty_tiles.zip",
+  "zip": "polyhaven-dirty_tiles.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/dirty_tiles",
+  "license": "CC0",
+  "author": "Matterfield, Jenelle van Heerden",
+  "tags": "3d,poly haven,cc0,texture,floor,tiles,dirty,tiles,indoor,indoor flooring",
+  "attr": "optional: Matterfield, Jenelle van Heerden (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 texture (1k). Source page states CC0.",
+  "kind": "pack"
+}

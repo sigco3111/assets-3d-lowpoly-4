@@ -1,0 +1,14 @@
+{
+  "name": "Security camera",
+  "file": "oga-security-camera-cctv/oga-security-camera-cctv.zip",
+  "zip": "oga-security-camera-cctv.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/security-camera-cctv",
+  "license": "CC0",
+  "author": "Zxelt",
+  "tags": "3d,opengameart,cc0,Security Camera",
+  "attr": "optional: Zxelt (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

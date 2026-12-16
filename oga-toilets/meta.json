@@ -1,0 +1,14 @@
+{
+  "name": "Toilets",
+  "file": "release:oga-toilets-v1/oga-toilets.zip",
+  "zip": "oga-toilets.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/toilets",
+  "license": "CC0",
+  "author": "loafbrr_1",
+  "tags": "3d,opengameart,cc0,toilet,urinal,sink,bathroom,gltf",
+  "attr": "optional: loafbrr_1 (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Some more random food.",
+  "file": "release:oga-some-more-random-food-v1/oga-some-more-random-food.zip",
+  "zip": "oga-some-more-random-food.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/some-more-random-food",
+  "license": "CC0",
+  "author": "DREAM_SEARCH_REPEAT",
+  "tags": "3d,opengameart,cc0,food,foods,kitchen,uv mapped,uv textured",
+  "attr": "optional: DREAM_SEARCH_REPEAT (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

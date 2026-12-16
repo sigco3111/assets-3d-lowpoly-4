@@ -1,0 +1,4 @@
+Source: https://opengameart.org/content/human-and-furry-base-meshes-daemonbase
+Author: DaemonOutcast
+License: CC0 (stated on the source page)
+Retrieved: 2026-12-16

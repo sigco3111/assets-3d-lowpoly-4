@@ -1,0 +1,14 @@
+{
+  "name": "Modular Cave Kit",
+  "file": "release:oga-modular-cave-kit-v1/oga-modular-cave-kit.zip",
+  "zip": "oga-modular-cave-kit.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/modular-cave-kit",
+  "license": "CC0",
+  "author": "Kenney",
+  "tags": "3d,opengameart,cc0,cave,modular,tiles,Arena",
+  "attr": "optional: Kenney (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

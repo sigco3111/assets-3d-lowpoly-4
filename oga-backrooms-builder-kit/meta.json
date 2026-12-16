@@ -1,0 +1,14 @@
+{
+  "name": "backrooms builder kit",
+  "file": "release:oga-backrooms-builder-kit-v1/oga-backrooms-builder-kit.zip",
+  "zip": "oga-backrooms-builder-kit.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/backrooms-builder-kit",
+  "license": "CC0",
+  "author": "cheerful sprite",
+  "tags": "3d,opengameart,cc0,backrooms,kit,building",
+  "attr": "optional: cheerful sprite (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

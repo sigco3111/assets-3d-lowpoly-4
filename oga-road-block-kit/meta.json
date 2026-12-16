@@ -1,0 +1,14 @@
+{
+  "name": "Road Block Kit",
+  "file": "release:oga-road-block-kit-v1/oga-road-block-kit.zip",
+  "zip": "oga-road-block-kit.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/road-block-kit",
+  "license": "CC0",
+  "author": "Kenney",
+  "tags": "3d,opengameart,cc0,city,road,tiles,roadway,dirt",
+  "attr": "optional: Kenney (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

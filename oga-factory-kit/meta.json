@@ -1,0 +1,14 @@
+{
+  "name": "Factory Kit",
+  "file": "oga-factory-kit/oga-factory-kit.zip",
+  "zip": "oga-factory-kit.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/factory-kit",
+  "license": "CC0",
+  "author": "Kenney",
+  "tags": "3d,opengameart,cc0,factory,warehouse,conveyor,belt,industry",
+  "attr": "optional: Kenney (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

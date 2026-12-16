@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Asphalt Pit Lane (Texture)",
+  "file": "release:polyhaven-asphalt_pit_lane-v1/polyhaven-asphalt_pit_lane.zip",
+  "zip": "polyhaven-asphalt_pit_lane.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/asphalt_pit_lane",
+  "license": "CC0",
+  "author": "Dimitrios Savva",
+  "tags": "3d,poly haven,cc0,texture,floor,asphalt,road,asphalt,asphalt road,road,roadway",
+  "attr": "optional: Dimitrios Savva (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 texture (1k). Source page states CC0.",
+  "kind": "pack"
+}

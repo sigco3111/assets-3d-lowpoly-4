@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Plank Flooring (Texture)",
+  "file": "release:polyhaven-plank_flooring-v1/polyhaven-plank_flooring.zip",
+  "zip": "polyhaven-plank_flooring.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/plank_flooring",
+  "license": "CC0",
+  "author": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,texture,floor,wood,indoor,brown,worn,dirty,stained",
+  "attr": "optional: Dario Barresi, Dimitrios Savva, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 texture (1k). Source page states CC0.",
+  "kind": "pack"
+}

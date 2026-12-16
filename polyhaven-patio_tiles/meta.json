@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Patio Tiles (Texture)",
+  "file": "release:polyhaven-patio_tiles-v1/polyhaven-patio_tiles.zip",
+  "zip": "polyhaven-patio_tiles.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/patio_tiles",
+  "license": "CC0",
+  "author": "Dario Barresi",
+  "tags": "3d,poly haven,cc0,texture,man made,floor,clean,tiles,ceramic,square,outdoor flooring",
+  "attr": "optional: Dario Barresi (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 texture (1k). Source page states CC0.",
+  "kind": "pack"
+}

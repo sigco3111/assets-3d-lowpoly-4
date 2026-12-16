@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Slab Tiles (Texture)",
+  "file": "release:polyhaven-slab_tiles-v1/polyhaven-slab_tiles.zip",
+  "zip": "polyhaven-slab_tiles.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/slab_tiles",
+  "license": "CC0",
+  "author": "Dario Barresi, Dimitrios Savva",
+  "tags": "3d,poly haven,cc0,texture,floor,man made,rock,flat,rocks,smooth,floor",
+  "attr": "optional: Dario Barresi, Dimitrios Savva (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 texture (1k). Source page states CC0.",
+  "kind": "pack"
+}

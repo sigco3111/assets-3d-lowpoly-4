@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Running Track (Texture)",
+  "file": "release:polyhaven-running_track-v1/polyhaven-running_track.zip",
+  "zip": "polyhaven-running_track.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/running_track",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,texture,man made,floor,outdoor,tracks,track,athletics,running",
+  "attr": "optional: Dimitrios Savva, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 texture (1k). Source page states CC0.",
+  "kind": "pack"
+}
